@@ -1,3 +1,6 @@
 target/
 **/*.rs.bk
 .DS_Store
+
+# rustc로 직접 컴파일한 실행 파일
+ep1_rustc/main
